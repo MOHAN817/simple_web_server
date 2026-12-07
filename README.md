@@ -166,7 +166,9 @@ httpd = HTTPServer(server_address, MyServer)
 
 httpd.serve_forever()
 # OUTPUT:
-![alt text](<ex 1 tr.png>)
-![alt text](<ex 1tab.png>)
+
+
+<img width="1263" height="590" alt="image" src="https://github.com/user-attachments/assets/c745e1dc-73de-43b8-a38d-f458d931fe55" />
+<img width="1273" height="677" alt="image" src="https://github.com/user-attachments/assets/b944787c-25bb-4e7c-b497-e6128c7642fd" />
 # RESULT:
 The program for implementing simple webserver is executed successfully.
